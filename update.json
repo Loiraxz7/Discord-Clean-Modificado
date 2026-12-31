@@ -1,0 +1,9 @@
+{
+    "version":  "0.8.6",
+    "publishedAt":  "2026-12-31T21:00:35Z",
+    "asset":  "CleanDiscordSetup.exe",
+    "url":  "https://github.com/Loiraxz7/Discord-Clean-Modificado/releases/download/v0.8.6/CleanDiscordSetup.exe",
+    "sha256":  "aeb4dd46f4e717c9682594c8c8df72f200c4986770bbce5f853f25089adb12c8",
+    "size":  3677798,
+    "notes":  "Latencia da transmissao quase zero: o video P2P enviado pelo Clean agora usa WebRTC-ForceSendPlayoutDelay (min_ms:0,max_ms:0) nos argumentos do WebView2, entao cada quadro e marcado com atraso de exibicao 0 e o viewer mostra o quadro assim que chega e fica completo (jitter buffer do video em 0, sem segurar ~40-60 ms); a folga do audio do sistema caiu de 80 ms para 40 ms e o jitter buffer de audio do viewer de 40 ms para 20 ms, sem eco, sem estalos e sem perda de pacotes. RAM de ~200-300 MB mesmo transmitindo tela e falando: limpeza leve de working set (SetProcessWorkingSetSize nos processos Browser/Renderer/GPU/utilitarios do WebView2, em thread de prioridade minima, a cada ~1,2 s enquanto visivel/ativo e ~5 s escondido) que devolve paginas ao Windows sem GC do V8, sem sinal de pressao de memoria e sem tocar em audio/captura/rede - nao congela a tela, nao derruba fps e nao gera glitch de audio. O botao Limpar durante chamada/transmissao passa a aplicar esse trim leve + varredura de imagens fora da tela. Base 0.8.5 com P2P iniciando no clique, previa na grade da chamada, Go Live nativo + P2P e correcao do Erro 2012/PiP."
+}
